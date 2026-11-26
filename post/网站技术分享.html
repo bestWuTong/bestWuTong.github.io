@@ -13,7 +13,6 @@
 		<link rel="stylesheet" href="../css/md-style.css" />
 		<link rel="stylesheet" type="text/css" href="../css/main.css" />
 		<link rel="stylesheet" type="text/css" href="../css/article.css" />
-		<script type="text/javascript" src="../js/jquery.min.js"></script>
 		<script type="text/javascript" src="../js/article.js"></script>
 
 	</head>
@@ -49,45 +48,37 @@
 				<div class="blur">
 				
 				<!-- 文章内容 -->
-				<div class="stackedit">
-				<div class="stackedit__html">
-<h1 id="网站技术分享"><span class="prefix"></span><span class="content">网站技术分享</span><span class="suffix"></span></h1>
-<blockquote>
+
+<main class="markdown-body">
+<h1 data-heading="网站技术分享" dir="auto" id="网站技术分享">网站技术分享</h1>
+<p class="toc-title">目录</p><ul><li class="toc-h2"><a href="#声明">声明</a></li><li class="toc-h2"><a href="#网站域名">网站域名</a></li><li class="toc-h2"><a href="#网站部署">网站部署</a></li><li class="toc-h2"><a href="#网站更新">网站更新</a></li><li class="toc-h2"><a href="#文章的撰写与发布">文章的撰写与发布</a></li><li class="toc-h2"><a href="#评论功能">评论功能</a></li><li class="toc-h2"><a href="#图片加载优化">图片加载优化</a></li></ul>
+
+<h2 data-heading="声明" dir="auto" id="声明">声明</h2>
+<p dir="auto">这是一篇由于 <strong>技术不足 + 经费不足</strong> 而产生的“畸形”的建站经验，仅供参考。</p>
+<h2 data-heading="网站域名" dir="auto" id="网站域名">网站域名</h2>
+<p dir="auto">本站域名从<a href="https://www.namesilo.com/" class="external-link" rel="noopener noreferrer" aria-label="https://www.namesilo.com/" data-tooltip-position="top" target="_blank">NameSilo</a>购入，.top域名相对实惠，首年十几块，后续每年三十多续费。为提高国内访问速度，额外采用国内的<a href="https://www.dnspod.cn/" class="external-link" rel="noopener noreferrer" aria-label="https://www.dnspod.cn/" data-tooltip-position="top" target="_blank">DNSPod</a>的免费DNS解析服务。</p>
+<h2 data-heading="网站部署" dir="auto" id="网站部署">网站部署</h2>
+<p dir="auto">网页全部代码及绝大部分资源文件托管在<a href="https://docs.github.com/zh/pages" class="external-link" rel="noopener noreferrer" aria-label="https://docs.github.com/zh/pages" data-tooltip-position="top" target="_blank">Github Pages</a>上，免费且相对稳定。</p>
+<h2 data-heading="网站更新" dir="auto" id="网站更新">网站更新</h2>
+<p dir="auto">本站主体为静态网页，依靠手动更新网页文件来更新网站。</p>
+<h2 data-heading="文章的撰写与发布" dir="auto" id="文章的撰写与发布">文章的撰写与发布</h2>
+<p dir="auto">使用<a href="https://stackedit.cn/" class="external-link" rel="noopener noreferrer" aria-label="https://stackedit.cn/" data-tooltip-position="top" target="_blank">StackEdit</a>撰写Markdown格式的文章，然后使用“导出为HTML”功能从事先写好的模板生成符合网站主题的HTML文件，最后上传到Github上的对应仓库及来实现文章发布。</p>
+<h2 data-heading="评论功能" dir="auto" id="评论功能">评论功能</h2>
+<p dir="auto">文章页底部的评论功能由<a href="https://valine.js.org/" class="external-link" rel="noopener noreferrer" aria-label="https://valine.js.org/" data-tooltip-position="top" target="_blank">Valine</a>评论系统实现，由<a href="https://www.leancloud.cn/" class="external-link" rel="noopener noreferrer" aria-label="https://www.leancloud.cn/" data-tooltip-position="top" target="_blank">LeanCloud</a>提供免费的“云引擎”和数据库服务。（由于LeanCloud将在2027年初停止对外提供服务，现已移除评论功能）</p>
+<h2 data-heading="图片加载优化" dir="auto" id="图片加载优化">图片加载优化</h2>
+<p dir="auto">由于本站首页图片过多，所以采用了以下几个方法来提高网站图片加载速度：</p>
+<ul>
+<li dir="auto">网站背景图片及首页“动态”栏图片均使用<a href="https://saerasoft.com/caesium/" class="external-link" rel="noopener noreferrer" aria-label="https://saerasoft.com/caesium/" data-tooltip-position="top" target="_blank">Caesium</a>图片压缩软件压缩成.webp格式，且文件大小由几MB甚至十几MB压缩到二百KB左右，大大提高加载速度。</li>
+<li dir="auto">网站背景图片及首页“动态”栏图片上传到<a href="https://imgchr.com/" class="external-link" rel="noopener noreferrer" aria-label="https://imgchr.com/" data-tooltip-position="top" target="_blank">路过图床</a>，进一步提高加载速度。</li>
+<li dir="auto">为首页“动态”栏图片 &lt; img &gt; 标签加上 loading="lazy" 属性，实现图片懒加载，这意味着只有浏览器可视区域内及附近的图像才会加载，网页滚动到下方时才会继续加载后面的图片，大大减轻了带宽压力。</li>
+</ul>
+<p dir="auto">一通操作下来，实测网站首页加载速度可由原来的十几秒优化到3秒以内(一般情况下)。</p>
+<blockquote dir="auto">
 <p>发布时间：2025-10-30 17:45<br>
 修改时间：2026-06-27 21:22<br>
 【作者：無同 | 未经许可，请勿转载！】</p>
 </blockquote>
-<p><strong>目录</strong></p>
-<p></p><div class="preview-toc"><ul><li class="preview-toc-item preview-toc-l1"><a href="#网站技术分享">网站技术分享</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#声明">声明</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#网站域名">网站域名</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#网站部署">网站部署</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#网站更新">网站更新</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#文章的撰写与发布">文章的撰写与发布</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#评论功能">评论功能</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#图片加载优化">图片加载优化</a></li></ul></li></ul></div><p></p>
-<h2 id="声明"><span class="prefix"></span><span class="content">声明</span><span class="suffix"></span></h2>
-<p>这是一篇由于 <strong>技术不足 + 经费不足</strong>  而产生的“畸形”的建站经验，仅供参考。</p>
-<h2 id="网站域名"><span class="prefix"></span><span class="content">网站域名</span><span class="suffix"></span></h2>
-<p>本站域名从<a href="https://www.namesilo.com/">NameSilo</a>购入，.top域名相对实惠，首年十几块，后续每年三十多续费。为提高国内访问速度，额外采用国内的<a href="https://www.dnspod.cn/">DNSPod</a>的免费DNS解析服务。</p>
-<h2 id="网站部署"><span class="prefix"></span><span class="content">网站部署</span><span class="suffix"></span></h2>
-<p>网页全部代码及绝大部分资源文件托管在<a href="https://docs.github.com/zh/pages">Github Pages</a>上，免费且相对稳定。</p>
-<h2 id="网站更新"><span class="prefix"></span><span class="content">网站更新</span><span class="suffix"></span></h2>
-<p>本站主体为静态网页，依靠手动更新网页文件来更新网站。</p>
-<h2 id="文章的撰写与发布"><span class="prefix"></span><span class="content">文章的撰写与发布</span><span class="suffix"></span></h2>
-<p>使用<a href="https://stackedit.cn/">StackEdit</a>撰写Markdown格式的文章，然后使用“导出为HTML”功能从事先写好的模板生成符合网站主题的HTML文件，最后上传到Github上的对应仓库及来实现文章发布。</p>
-<h2 id="评论功能"><span class="prefix"></span><span class="content">评论功能</span><span class="suffix"></span></h2>
-<p>文章页底部的评论功能由<a href="https://valine.js.org/">Valine</a>评论系统实现，由<a href="https://www.leancloud.cn/">LeanCloud</a>提供免费的“云引擎”和数据库服务。（由于LeanCloud将在2027年初停止对外提供服务，现已移除评论功能）</p>
-<h2 id="图片加载优化"><span class="prefix"></span><span class="content">图片加载优化</span><span class="suffix"></span></h2>
-<p>由于本站首页图片过多，所以采用了以下几个方法来提高网站图片加载速度：</p>
-<ul>
-<li>网站背景图片及首页“动态”栏图片均使用<a href="https://saerasoft.com/caesium/">Caesium</a>图片压缩软件压缩成.webp格式，且文件大小由几MB甚至十几MB压缩到二百KB左右，大大提高加载速度。</li>
-<li>网站背景图片及首页“动态”栏图片上传到<a href="https://imgchr.com/">路过图床</a>，进一步提高加载速度。</li>
-<li>为首页“动态”栏图片 &lt; img &gt; 标签加上 loading=“lazy” 属性，实现图片懒加载，这意味着只有浏览器可视区域内及附近的图像才会加载，网页滚动到下方时才会继续加载后面的图片，大大减轻了带宽压力。</li>
-</ul>
-<p>一通操作下来，实测网站首页加载速度可由原来的十几秒优化到3秒以内(一般情况下)。</p>
-
-				</div>
-				</div>
+</main>
 
 				</div>
 			</div>
@@ -136,4 +127,3 @@
 	Powered by WuTong
 ================================================================
 -->
-

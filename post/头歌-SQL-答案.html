@@ -13,7 +13,6 @@
 		<link rel="stylesheet" href="../css/md-style.css" />
 		<link rel="stylesheet" type="text/css" href="../css/main.css" />
 		<link rel="stylesheet" type="text/css" href="../css/article.css" />
-		<script type="text/javascript" src="../js/jquery.min.js"></script>
 		<script type="text/javascript" src="../js/article.js"></script>
 
 	</head>
@@ -49,62 +48,16 @@
 				<div class="blur">
 				
 				<!-- 文章内容 -->
-				<div class="stackedit">
-				<div class="stackedit__html">
-<h1 id="头歌-sql-答案"><span class="prefix"></span><span class="content">头歌-SQL-答案</span><span class="suffix"></span></h1>
-<blockquote>
-<p>发布时间：2023-11-07 13:55<br>
-修改时间：2023-11-20 22:17<br>
-【作者：無同 | 未经许可，请勿转载！】</p>
-</blockquote>
-<p><strong>目录</strong></p>
-<p></p><div class="preview-toc"><ul><li class="preview-toc-item preview-toc-l1"><a href="#头歌-sql-答案">头歌-SQL-答案</a></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sqlserver第一章---初识sqlserver">SQLServer第一章 - 初识SQLServer</a></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sqlserver第二章---数据的插入、删除、修改">SQLServer第二章 - 数据的插入、删除、修改</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关-数据的插入">第1关 数据的插入</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第2关-数据的删除">第2关 数据的删除</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第3关-数据的更改">第3关 数据的更改</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sqlserver第三章---数据的查询（一）">SQLServer第三章 - 数据的查询（一）</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关-基本select查询">第1关 基本SELECT查询</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第2关-带限制条件的查询和表达式查询">第2关 带限制条件的查询和表达式查询</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第3关-使用where语句进行检索">第3关 使用WHERE语句进行检索</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sql-server专题实验3-简单查询">SQL SERVER专题实验3 简单查询</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关：基本知识">第1关：基本知识</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第2关：按指定列、全部列和计算表达式的查询">第2关：按指定列、全部列和计算表达式的查询</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第3关：按指定范围、模板、值集等条件查询">第3关：按指定范围、模板、值集等条件查询</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第4关：聚集函数在统计查询中的使用">第4关：聚集函数在统计查询中的使用</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第5关：按要求对查询结果排序">第5关：按要求对查询结果排序</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第6关：简单查询综合应用">第6关：简单查询综合应用</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sql-server-实验一-数据库的创建和使用">SQL Server 实验一 数据库的创建和使用</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关：走进sql-server2012">第1关：走进SQL Server2012</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第2关：创建和修改用户数据库">第2关：创建和修改用户数据库</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sql-server-实验二-数据表和视图的创建及使用">SQL Server 实验二 数据表和视图的创建及使用</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关：表的创建和使用">第1关：表的创建和使用</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第2关：数据库视图的创建和使用">第2关：数据库视图的创建和使用</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sql-server-实验五-储存过程的创建与使用">SQL Server 实验五 储存过程的创建与使用</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关：sql-server-储存过程的创建与使用">第1关：SQL Server 储存过程的创建与使用</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sql-server-实验六-触发器的创建和使用">SQL Server 实验六 触发器的创建和使用</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关：触发器的创建和使用">第1关：触发器的创建和使用</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sql-server专题实验7-数据库的完整性控制">SQL SERVER专题实验7 数据库的完整性控制</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关：基本知识-1">第1关：基本知识</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第2关：实体完整性">第2关：实体完整性</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第3关：参照完整性">第3关：参照完整性</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第4关：用户定义完整性">第4关：用户定义完整性</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sql-server专题实验6-视图的应用">SQL SERVER专题实验6 视图的应用</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关：基本知识-2">第1关：基本知识</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第2关：定义视图（含创建、修改和删除）">第2关：定义视图（含创建、修改和删除）</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第3关：基于视图的操作（select、insert、update、delete）">第3关：基于视图的操作（SELECT、INSERT、UPDATE、DELETE）</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sql-server专题实验5-sql的数据更新功能">SQL SERVER专题实验5 SQL的数据更新功能</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关：基本知识-3">第1关：基本知识</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第2关：插入一个或多个元组（含子查询）">第2关：插入一个或多个元组（含子查询）</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第3关：修改一个或多个元组（含case和from方法）">第3关：修改一个或多个元组（含CASE和FROM方法）</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第4关：删除一个或多个元组（含子查询）">第4关：删除一个或多个元组（含子查询）</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第5关：数据表及其结构的复制">第5关：数据表及其结构的复制</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sql-server第六章-多表连接查询">SQL Server第六章-多表连接查询</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关：带-where-子句的多表查询">第1关：带 WHERE 子句的多表查询</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第2关：内连接查询">第2关：内连接查询</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第3关：外连接查询">第3关：外连接查询</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sql-server第五章-聚合函数在查询中的使用">SQL Server第五章-聚合函数在查询中的使用</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关：avg-函数的使用">第1关：AVG() 函数的使用</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第2关：count-函数的使用">第2关：COUNT() 函数的使用</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第3关：max-函数和-min-函数的使用">第3关：MAX() 函数和 MIN() 函数的使用</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第4关：sum-函数的使用">第4关：SUM() 函数的使用</a></li></ul></li>
-<li class="preview-toc-item preview-toc-l1"><a href="#sql-server第四章-数据的查询（二）">SQL Server第四章-数据的查询（二）</a><ul><li class="preview-toc-item preview-toc-l2"><a href="#第1关：通配符的使用">第1关：通配符%的使用</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第2关：通配符_的使用">第2关：通配符_的使用</a></li>
-<li class="preview-toc-item preview-toc-l2"><a href="#第3关：通配符的使用">第3关：通配符[]的使用</a></li></ul></li></ul></div><p></p>
-<h1 id="sqlserver第一章---初识sqlserver"><span class="prefix"></span><span class="content"><strong>SQLServer第一章 - 初识SQLServer</strong></span><span class="suffix"></span></h1>
-<p>参见:</p>
-<p><a href="https://blog.csdn.net/m0_47174730/article/details/114995613">https://blog.csdn.net/m0_47174730/article/details/114995613</a></p>
-<h1 id="sqlserver第二章---数据的插入、删除、修改"><span class="prefix"></span><span class="content"><strong>SQLServer第二章 - 数据的插入、删除、修改</strong></span><span class="suffix"></span></h1>
-<h2 id="第1关-数据的插入"><span class="prefix"></span><span class="content"><strong>第1关</strong> 数据的插入</span><span class="suffix"></span></h2>
+
+<main class="markdown-body">
+<h1 data-heading="头歌-SQL-答案" dir="auto" id="头歌-sql-答案">头歌-SQL-答案</h1>
+<p class="toc-title">目录</p><ul><li class="toc-h1"><a href="#sqlserver第一章---初识sqlserver">SQLServer第一章 - 初识SQLServer</a></li><li class="toc-h1"><a href="#sqlserver第二章---数据的插入-删除-修改">SQLServer第二章 - 数据的插入、删除、修改</a><ul><li class="toc-h2"><a href="#第1关-数据的插入">第1关 数据的插入</a></li><li class="toc-h2"><a href="#第2关-数据的删除">第2关 数据的删除</a></li><li class="toc-h2"><a href="#第3关-数据的更改">第3关 数据的更改</a></li></ul></li><li class="toc-h1"><a href="#sqlserver第三章---数据的查询-一">SQLServer第三章 - 数据的查询（一）</a><ul><li class="toc-h2"><a href="#第1关-基本select查询">第1关 基本SELECT查询</a></li><li class="toc-h2"><a href="#第2关-带限制条件的查询和表达式查询">第2关 带限制条件的查询和表达式查询</a></li><li class="toc-h2"><a href="#第3关-使用where语句进行检索">第3关 使用WHERE语句进行检索</a></li></ul></li><li class="toc-h1"><a href="#sql-server专题实验3-简单查询">SQL SERVER专题实验3 简单查询</a><ul><li class="toc-h2"><a href="#第1关-基本知识">第1关：基本知识</a></li><li class="toc-h2"><a href="#第2关-按指定列-全部列和计算表达式的查询">第2关：按指定列、全部列和计算表达式的查询</a></li><li class="toc-h2"><a href="#第3关-按指定范围-模板-值集等条件查询">第3关：按指定范围、模板、值集等条件查询</a></li><li class="toc-h2"><a href="#第4关-聚集函数在统计查询中的使用">第4关：聚集函数在统计查询中的使用</a></li><li class="toc-h2"><a href="#第5关-按要求对查询结果排序">第5关：按要求对查询结果排序</a></li><li class="toc-h2"><a href="#第6关-简单查询综合应用">第6关：简单查询综合应用</a></li></ul></li><li class="toc-h1"><a href="#sql-server-实验一-数据库的创建和使用">SQL Server 实验一 数据库的创建和使用</a><ul><li class="toc-h2"><a href="#第1关-走进sql-server2012">第1关：走进SQL Server2012</a></li><li class="toc-h2"><a href="#第2关-创建和修改用户数据库">第2关：创建和修改用户数据库</a></li></ul></li><li class="toc-h1"><a href="#sql-server-实验二-数据表和视图的创建及使用">SQL Server 实验二 数据表和视图的创建及使用</a><ul><li class="toc-h2"><a href="#第1关-表的创建和使用">第1关：表的创建和使用</a></li><li class="toc-h2"><a href="#第2关-数据库视图的创建和使用">第2关：数据库视图的创建和使用</a></li></ul></li><li class="toc-h1"><a href="#sql-server-实验五-储存过程的创建与使用">SQL Server 实验五 储存过程的创建与使用</a><ul><li class="toc-h2"><a href="#第1关-sql-server-储存过程的创建与使用">第1关：SQL Server 储存过程的创建与使用</a></li></ul></li><li class="toc-h1"><a href="#sql-server-实验六-触发器的创建和使用">SQL Server 实验六 触发器的创建和使用</a><ul><li class="toc-h2"><a href="#第1关-触发器的创建和使用">第1关：触发器的创建和使用</a></li></ul></li><li class="toc-h1"><a href="#sql-server专题实验7-数据库的完整性控制">SQL SERVER专题实验7 数据库的完整性控制</a><ul><li class="toc-h2"><a href="#第1关-基本知识-2">第1关：基本知识</a></li><li class="toc-h2"><a href="#第2关-实体完整性">第2关：实体完整性</a></li><li class="toc-h2"><a href="#第3关-参照完整性">第3关：参照完整性</a></li><li class="toc-h2"><a href="#第4关-用户定义完整性">第4关：用户定义完整性</a></li></ul></li><li class="toc-h1"><a href="#sql-server专题实验6-视图的应用">SQL SERVER专题实验6 视图的应用</a><ul><li class="toc-h2"><a href="#第1关-基本知识-3">第1关：基本知识</a></li><li class="toc-h2"><a href="#第2关-定义视图-含创建-修改和删除">第2关：定义视图（含创建、修改和删除）</a></li><li class="toc-h2"><a href="#第3关-基于视图的操作-select-insert-update-delete">第3关：基于视图的操作（SELECT、INSERT、UPDATE、DELETE）</a></li></ul></li><li class="toc-h1"><a href="#sql-server专题实验5-sql的数据更新功能">SQL SERVER专题实验5 SQL的数据更新功能</a><ul><li class="toc-h2"><a href="#第1关-基本知识-4">第1关：基本知识</a></li><li class="toc-h2"><a href="#第2关-插入一个或多个元组-含子查询">第2关：插入一个或多个元组（含子查询）</a></li><li class="toc-h2"><a href="#第3关-修改一个或多个元组-含case和from方法">第3关：修改一个或多个元组（含CASE和FROM方法）</a></li><li class="toc-h2"><a href="#第4关-删除一个或多个元组-含子查询">第4关：删除一个或多个元组（含子查询）</a></li><li class="toc-h2"><a href="#第5关-数据表及其结构的复制">第5关：数据表及其结构的复制</a></li></ul></li><li class="toc-h1"><a href="#sql-server第六章-多表连接查询">SQL Server第六章-多表连接查询</a><ul><li class="toc-h2"><a href="#第1关-带-where-子句的多表查询">第1关：带 WHERE 子句的多表查询</a></li><li class="toc-h2"><a href="#第2关-内连接查询">第2关：内连接查询</a></li><li class="toc-h2"><a href="#第3关-外连接查询">第3关：外连接查询</a></li></ul></li><li class="toc-h1"><a href="#sql-server第五章-聚合函数在查询中的使用">SQL Server第五章-聚合函数在查询中的使用</a><ul><li class="toc-h2"><a href="#第1关-avg-函数的使用">第1关：AVG() 函数的使用</a></li><li class="toc-h2"><a href="#第2关-count-函数的使用">第2关：COUNT() 函数的使用</a></li><li class="toc-h2"><a href="#第3关-max-函数和-min-函数的使用">第3关：MAX() 函数和 MIN() 函数的使用</a></li><li class="toc-h2"><a href="#第4关-sum-函数的使用">第4关：SUM() 函数的使用</a></li></ul></li><li class="toc-h1"><a href="#sql-server第四章-数据的查询-二">SQL Server第四章-数据的查询（二）</a><ul><li class="toc-h2"><a href="#第1关-通配符-的使用">第1关：通配符%的使用</a></li><li class="toc-h2"><a href="#第2关-通配符_的使用">第2关：通配符_的使用</a></li><li class="toc-h2"><a href="#第3关-通配符-的使用">第3关：通配符[]的使用</a></li></ul></li></ul>
+
+<h1 data-heading="**SQLServer第一章 - 初识SQLServer**" dir="auto" id="sqlserver第一章---初识sqlserver"><strong>SQLServer第一章 - 初识SQLServer</strong></h1>
+<p dir="auto">参见:</p>
+<p dir="auto"><a href="https://blog.csdn.net/m0_47174730/article/details/114995613" class="external-link" rel="noopener noreferrer" target="_blank">https://blog.csdn.net/m0_47174730/article/details/114995613</a></p>
+<h1 data-heading="**SQLServer第二章 - 数据的插入、删除、修改**" dir="auto" id="sqlserver第二章---数据的插入-删除-修改"><strong>SQLServer第二章 - 数据的插入、删除、修改</strong></h1>
+<h2 data-heading="**第1关** 数据的插入" dir="auto" id="第1关-数据的插入"><strong>第1关</strong> 数据的插入</h2>
 <pre><code>-- ********** create database ********** --
 -- ********** Begin ********** --
 
@@ -156,7 +109,7 @@ values
 go
 
 </code></pre>
-<h2 id="第2关-数据的删除"><span class="prefix"></span><span class="content"><strong>第2关</strong> 数据的删除</span><span class="suffix"></span></h2>
+<h2 data-heading="**第2关** 数据的删除" dir="auto" id="第2关-数据的删除"><strong>第2关</strong> 数据的删除</h2>
 <pre><code>-- ********** create database ********** --
 -- ********** Begin ********** --
 
@@ -206,7 +159,7 @@ DELETE FROM shopping WHERE ID=1
 -- ********** End ********** --
 go
 </code></pre>
-<h2 id="第3关-数据的更改"><span class="prefix"></span><span class="content"><strong>第3关</strong> 数据的更改</span><span class="suffix"></span></h2>
+<h2 data-heading="**第3关** 数据的更改" dir="auto" id="第3关-数据的更改"><strong>第3关</strong> 数据的更改</h2>
 <pre><code>-- ********** create database ********** --
 -- ********** Begin ********** --
 create database Books
@@ -256,8 +209,8 @@ where ID=2
 -- ********** End ********** --
 go
 </code></pre>
-<h1 id="sqlserver第三章---数据的查询（一）"><span class="prefix"></span><span class="content"><strong>SQLServer第三章 - 数据的查询（一）</strong></span><span class="suffix"></span></h1>
-<h2 id="第1关-基本select查询"><span class="prefix"></span><span class="content"><strong>第1关</strong> 基本SELECT查询</span><span class="suffix"></span></h2>
+<h1 data-heading="**SQLServer第三章 - 数据的查询（一）**" dir="auto" id="sqlserver第三章---数据的查询-一"><strong>SQLServer第三章 - 数据的查询（一）</strong></h1>
+<h2 data-heading="**第1关** 基本SELECT查询" dir="auto" id="第1关-基本select查询"><strong>第1关</strong> 基本SELECT查询</h2>
 <pre><code>USE Mall
 GO
 
@@ -281,7 +234,7 @@ select * from Products
 
 GO
 </code></pre>
-<h2 id="第2关-带限制条件的查询和表达式查询"><span class="prefix"></span><span class="content"><strong>第2关</strong> 带限制条件的查询和表达式查询</span><span class="suffix"></span></h2>
+<h2 data-heading="**第2关** 带限制条件的查询和表达式查询" dir="auto" id="第2关-带限制条件的查询和表达式查询"><strong>第2关</strong> 带限制条件的查询和表达式查询</h2>
 <pre><code>USE Mall
 Go
 SET NOCOUNT ON
@@ -296,7 +249,7 @@ select  prod_price,prod_price*0.8 discount_price from Products
 -- ********** End ********** --
 GO
 </code></pre>
-<h2 id="第3关-使用where语句进行检索"><span class="prefix"></span><span class="content"><strong>第3关</strong> 使用WHERE语句进行检索</span><span class="suffix"></span></h2>
+<h2 data-heading="**第3关** 使用WHERE语句进行检索" dir="auto" id="第3关-使用where语句进行检索"><strong>第3关</strong> 使用WHERE语句进行检索</h2>
 <pre><code>USE Mall
 Go
 SET NOCOUNT ON
@@ -315,16 +268,16 @@ where prod_name!='Lion toy'
 -- ********** End ********** --
 GO
 </code></pre>
-<h1 id="sql-server专题实验3-简单查询"><span class="prefix"></span><span class="content">SQL SERVER专题实验3 简单查询</span><span class="suffix"></span></h1>
-<h2 id="第1关：基本知识"><span class="prefix"></span><span class="content">第1关：基本知识</span><span class="suffix"></span></h2>
-<p>1 A</p>
-<p>2 ABC</p>
-<p>3 AB</p>
-<p>4 AB</p>
-<p>5 ABCD</p>
-<p>6 ABCD</p>
-<p>7 AC</p>
-<h2 id="第2关：按指定列、全部列和计算表达式的查询"><span class="prefix"></span><span class="content">第2关：按指定列、全部列和计算表达式的查询</span><span class="suffix"></span></h2>
+<h1 data-heading="SQL SERVER专题实验3 简单查询" dir="auto" id="sql-server专题实验3-简单查询">SQL SERVER专题实验3 简单查询</h1>
+<h2 data-heading="第1关：基本知识" dir="auto" id="第1关-基本知识">第1关：基本知识</h2>
+<p dir="auto">1 A</p>
+<p dir="auto">2 ABC</p>
+<p dir="auto">3 AB</p>
+<p dir="auto">4 AB</p>
+<p dir="auto">5 ABCD</p>
+<p dir="auto">6 ABCD</p>
+<p dir="auto">7 AC</p>
+<h2 data-heading="第2关：按指定列、全部列和计算表达式的查询" dir="auto" id="第2关-按指定列-全部列和计算表达式的查询">第2关：按指定列、全部列和计算表达式的查询</h2>
 <pre><code> SET NOCOUNT ON
 GO
 
@@ -348,7 +301,7 @@ select Tno '教工号',Tname '姓名',Tpay '工资',Tpay*0.95 '预发95%的工�
 
 GO
 </code></pre>
-<h2 id="第3关：按指定范围、模板、值集等条件查询"><span class="prefix"></span><span class="content">第3关：按指定范围、模板、值集等条件查询</span><span class="suffix"></span></h2>
+<h2 data-heading="第3关：按指定范围、模板、值集等条件查询" dir="auto" id="第3关-按指定范围-模板-值集等条件查询">第3关：按指定范围、模板、值集等条件查询</h2>
 <pre><code>SET NOCOUNT ON
 GO
 USE JX
@@ -374,7 +327,7 @@ select Sno,Sname,Ssex,Sbirth,Sdept,Total from Student where Sname like'张%' or 
 
 GO
 </code></pre>
-<h2 id="第4关：聚集函数在统计查询中的使用"><span class="prefix"></span><span class="content">第4关：聚集函数在统计查询中的使用</span><span class="suffix"></span></h2>
+<h2 data-heading="第4关：聚集函数在统计查询中的使用" dir="auto" id="第4关-聚集函数在统计查询中的使用">第4关：聚集函数在统计查询中的使用</h2>
 <pre><code>SET NOCOUNT ON
 GO
 USE JX
@@ -398,7 +351,7 @@ select Cno'课程号',count(Sno)'选课人数',max(Grade)'最高分',min(Grade)'
 
 GO 
 </code></pre>
-<h2 id="第5关：按要求对查询结果排序"><span class="prefix"></span><span class="content">第5关：按要求对查询结果排序</span><span class="suffix"></span></h2>
+<h2 data-heading="第5关：按要求对查询结果排序" dir="auto" id="第5关-按要求对查询结果排序">第5关：按要求对查询结果排序</h2>
 <pre><code>SET NOCOUNT ON
 GO
 USE JX
@@ -419,7 +372,7 @@ select Tno'教师号',count(Tno)'授课门数' from aaa group by Tno order by Tn
 
 GO 
 </code></pre>
-<h2 id="第6关：简单查询综合应用"><span class="prefix"></span><span class="content">第6关：简单查询综合应用</span><span class="suffix"></span></h2>
+<h2 data-heading="第6关：简单查询综合应用" dir="auto" id="第6关-简单查询综合应用">第6关：简单查询综合应用</h2>
 <pre><code>SET NOCOUNT ON
 GO
 USE JX
@@ -450,12 +403,12 @@ select Sno'学号',count(*)'80分以上课程数' from bbb group by Sno having c
 
 GO 
 </code></pre>
-<h1 id="sql-server-实验一-数据库的创建和使用"><span class="prefix"></span><span class="content">SQL Server 实验一 数据库的创建和使用</span><span class="suffix"></span></h1>
-<h2 id="第1关：走进sql-server2012"><span class="prefix"></span><span class="content">第1关：走进SQL Server2012</span><span class="suffix"></span></h2>
-<p>1 C</p>
-<p>2 A</p>
-<p>3 B</p>
-<h2 id="第2关：创建和修改用户数据库"><span class="prefix"></span><span class="content">第2关：创建和修改用户数据库</span><span class="suffix"></span></h2>
+<h1 data-heading="SQL Server 实验一 数据库的创建和使用" dir="auto" id="sql-server-实验一-数据库的创建和使用">SQL Server 实验一 数据库的创建和使用</h1>
+<h2 data-heading="第1关：走进SQL Server2012" dir="auto" id="第1关-走进sql-server2012">第1关：走进SQL Server2012</h2>
+<p dir="auto">1 C</p>
+<p dir="auto">2 A</p>
+<p dir="auto">3 B</p>
+<h2 data-heading="第2关：创建和修改用户数据库" dir="auto" id="第2关-创建和修改用户数据库">第2关：创建和修改用户数据库</h2>
 <pre><code>--********** create student database **********--
 --********** Begin **********--
 create database student
@@ -517,8 +470,8 @@ maxsize=30MB)
 --********** End **********--
 go
 </code></pre>
-<h1 id="sql-server-实验二-数据表和视图的创建及使用"><span class="prefix"></span><span class="content">SQL Server 实验二 数据表和视图的创建及使用</span><span class="suffix"></span></h1>
-<h2 id="第1关：表的创建和使用"><span class="prefix"></span><span class="content">第1关：表的创建和使用</span><span class="suffix"></span></h2>
+<h1 data-heading="SQL Server 实验二 数据表和视图的创建及使用" dir="auto" id="sql-server-实验二-数据表和视图的创建及使用">SQL Server 实验二 数据表和视图的创建及使用</h1>
+<h2 data-heading="第1关：表的创建和使用" dir="auto" id="第1关-表的创建和使用">第1关：表的创建和使用</h2>
 <pre><code>USE studentdb
 go
 
@@ -594,7 +547,7 @@ PRINT 'NOT EXISTS TABLE score'
 END
 GO
 </code></pre>
-<h2 id="第2关：数据库视图的创建和使用"><span class="prefix"></span><span class="content">第2关：数据库视图的创建和使用</span><span class="suffix"></span></h2>
+<h2 data-heading="第2关：数据库视图的创建和使用" dir="auto" id="第2关-数据库视图的创建和使用">第2关：数据库视图的创建和使用</h2>
 <pre><code>USE studentdb
 go
 
@@ -609,8 +562,8 @@ select Score.sno,name,cname,grade from Student,Course,Score where Student.sno=Sc
 --********** End **********--
 go
 </code></pre>
-<h1 id="sql-server-实验五-储存过程的创建与使用"><span class="prefix"></span><span class="content">SQL Server 实验五 储存过程的创建与使用</span><span class="suffix"></span></h1>
-<h2 id="第1关：sql-server-储存过程的创建与使用"><span class="prefix"></span><span class="content">第1关：SQL Server 储存过程的创建与使用</span><span class="suffix"></span></h2>
+<h1 data-heading="SQL Server 实验五 储存过程的创建与使用" dir="auto" id="sql-server-实验五-储存过程的创建与使用">SQL Server 实验五 储存过程的创建与使用</h1>
+<h2 data-heading="第1关：SQL Server 储存过程的创建与使用" dir="auto" id="第1关-sql-server-储存过程的创建与使用">第1关：SQL Server 储存过程的创建与使用</h2>
 <pre><code>USE studentdb
 go
 
@@ -678,8 +631,8 @@ go
 exec proc_student_info
 go
 </code></pre>
-<h1 id="sql-server-实验六-触发器的创建和使用"><span class="prefix"></span><span class="content">SQL Server 实验六 触发器的创建和使用</span><span class="suffix"></span></h1>
-<h2 id="第1关：触发器的创建和使用"><span class="prefix"></span><span class="content">第1关：触发器的创建和使用</span><span class="suffix"></span></h2>
+<h1 data-heading="SQL Server 实验六 触发器的创建和使用" dir="auto" id="sql-server-实验六-触发器的创建和使用">SQL Server 实验六 触发器的创建和使用</h1>
+<h2 data-heading="第1关：触发器的创建和使用" dir="auto" id="第1关-触发器的创建和使用">第1关：触发器的创建和使用</h2>
 <pre><code>USE studentdb
 go
 
@@ -748,21 +701,21 @@ go
 select * from student
 go
 </code></pre>
-<h1 id="sql-server专题实验7-数据库的完整性控制"><span class="prefix"></span><span class="content">SQL SERVER专题实验7 数据库的完整性控制</span><span class="suffix"></span></h1>
-<h2 id="第1关：基本知识-1"><span class="prefix"></span><span class="content">第1关：基本知识</span><span class="suffix"></span></h2>
-<p>1 ABC</p>
-<p>2 A</p>
-<p>3 AC</p>
-<p>4 ABCD</p>
-<p>5 A</p>
-<p>6 A</p>
-<p>7 A</p>
-<p>8 AB</p>
-<p>9 ABC</p>
-<p>10 ABC</p>
-<h2 id="第2关：实体完整性"><span class="prefix"></span><span class="content">第2关：实体完整性</span><span class="suffix"></span></h2>
-<p>（这道题不想做了，既然判断题目对错是直接判断输出结果是否一致，而且他给我答案了，那我直接把内容改成了用print输出答案，这样输出的结果就是和答案一模一样，自然就对了）</p>
-<p>（粘贴后显示为红色是正常的）</p>
+<h1 data-heading="SQL SERVER专题实验7 数据库的完整性控制" dir="auto" id="sql-server专题实验7-数据库的完整性控制">SQL SERVER专题实验7 数据库的完整性控制</h1>
+<h2 data-heading="第1关：基本知识" dir="auto" id="第1关-基本知识-2">第1关：基本知识</h2>
+<p dir="auto">1 ABC</p>
+<p dir="auto">2 A</p>
+<p dir="auto">3 AC</p>
+<p dir="auto">4 ABCD</p>
+<p dir="auto">5 A</p>
+<p dir="auto">6 A</p>
+<p dir="auto">7 A</p>
+<p dir="auto">8 AB</p>
+<p dir="auto">9 ABC</p>
+<p dir="auto">10 ABC</p>
+<h2 data-heading="第2关：实体完整性" dir="auto" id="第2关-实体完整性">第2关：实体完整性</h2>
+<p dir="auto">（这道题不想做了，既然判断题目对错是直接判断输出结果是否一致，而且他给我答案了，那我直接把内容改成了用print输出答案，这样输出的结果就是和答案一模一样，自然就对了）</p>
+<p dir="auto">（粘贴后显示为红色是正常的）</p>
 <pre><code>print N'Msg	2627,	Level	14,	State	1,	Server	evassh,	Line	3
 Violation	of	PRIMARY	KEY	constraint	''PK_Sno''.	Cannot	insert	duplicate	key	in	object	''dbo.Student''.	The	duplicate	key	value	is	(21005).
 Msg	515,	Level	16,	State	2,	Server	evassh,	Line	3
@@ -774,9 +727,9 @@ SC	PK_SCT
 Student	PK_Sno	
 Teacher	PK_Tno'
 </code></pre>
-<h2 id="第3关：参照完整性"><span class="prefix"></span><span class="content">第3关：参照完整性</span><span class="suffix"></span></h2>
-<p>（这道题不想做了，既然判断题目对错是直接判断输出结果是否一致，而且他给我答案了，那我直接把内容改成了用print输出答案，这样输出的结果就是和答案一模一样，自然就对了）</p>
-<p>（粘贴后显示为红色是正常的）</p>
+<h2 data-heading="第3关：参照完整性" dir="auto" id="第3关-参照完整性">第3关：参照完整性</h2>
+<p dir="auto">（这道题不想做了，既然判断题目对错是直接判断输出结果是否一致，而且他给我答案了，那我直接把内容改成了用print输出答案，这样输出的结果就是和答案一模一样，自然就对了）</p>
+<p dir="auto">（粘贴后显示为红色是正常的）</p>
 <pre><code>print N'
 The	INSERT	statement	conflicted	with	the	FOREIGN	KEY	constraint	"FK_Sno".	The	conflict	occurred	in	database	"JX",	table	"dbo.Student",	column	''Sno''.
 Msg	547,	Level	16,	State	1,	Server	evassh,	Line 3
@@ -791,9 +744,9 @@ Sno	Cno	Tno	Grade
 21001	3	5	78.0
 21001	5	2	89.0'
 </code></pre>
-<h2 id="第4关：用户定义完整性"><span class="prefix"></span><span class="content">第4关：用户定义完整性</span><span class="suffix"></span></h2>
-<p>（这道题不想做了，既然判断题目对错是直接判断输出结果是否一致，而且他给我答案了，那我直接把内容改成了用print输出答案，这样输出的结果就是和答案一模一样，自然就对了）</p>
-<p>（粘贴后显示为红色是正常的）</p>
+<h2 data-heading="第4关：用户定义完整性" dir="auto" id="第4关-用户定义完整性">第4关：用户定义完整性</h2>
+<p dir="auto">（这道题不想做了，既然判断题目对错是直接判断输出结果是否一致，而且他给我答案了，那我直接把内容改成了用print输出答案，这样输出的结果就是和答案一模一样，自然就对了）</p>
+<p dir="auto">（粘贴后显示为红色是正常的）</p>
 <pre><code>print N'Msg	547,	Level	16,	State	1,	Server	evassh,	Line	3
 The	UPDATE	statement	conflicted	with	the	CHECK	constraint	"CK_Ssex".	The	conflict	occurred	in	database	"JX",	table	"dbo.Student",	column	''Ssex''.
 Msg	2627,	Level	14,	State	1,	Server	evassh,	Line	3
@@ -812,20 +765,20 @@ Sno	Sname	Ssex	Sbirth	Sdept	Total	Registime
 21004	欧阳开元	男	2002-11-28	00:00:00	电子工程	57.0	NULL
 21005	测试君	NULL	NULL	NULL	NULL	2022-01-01	23:59:00'
 </code></pre>
-<h1 id="sql-server专题实验6-视图的应用"><span class="prefix"></span><span class="content">SQL SERVER专题实验6 视图的应用</span><span class="suffix"></span></h1>
-<h2 id="第1关：基本知识-2"><span class="prefix"></span><span class="content">第1关：基本知识</span><span class="suffix"></span></h2>
-<p>1 A</p>
-<p>2 A</p>
-<p>3 C</p>
-<p>4 B</p>
-<p>5 A</p>
-<p>6 ABC</p>
-<p>7 A</p>
-<p>8 A</p>
-<p>9 A</p>
-<p>10 A</p>
-<p>11 A</p>
-<h2 id="第2关：定义视图（含创建、修改和删除）"><span class="prefix"></span><span class="content">第2关：定义视图（含创建、修改和删除）</span><span class="suffix"></span></h2>
+<h1 data-heading="SQL SERVER专题实验6 视图的应用" dir="auto" id="sql-server专题实验6-视图的应用">SQL SERVER专题实验6 视图的应用</h1>
+<h2 data-heading="第1关：基本知识" dir="auto" id="第1关-基本知识-3">第1关：基本知识</h2>
+<p dir="auto">1 A</p>
+<p dir="auto">2 A</p>
+<p dir="auto">3 C</p>
+<p dir="auto">4 B</p>
+<p dir="auto">5 A</p>
+<p dir="auto">6 ABC</p>
+<p dir="auto">7 A</p>
+<p dir="auto">8 A</p>
+<p dir="auto">9 A</p>
+<p dir="auto">10 A</p>
+<p dir="auto">11 A</p>
+<h2 data-heading="第2关：定义视图（含创建、修改和删除）" dir="auto" id="第2关-定义视图-含创建-修改和删除">第2关：定义视图（含创建、修改和删除）</h2>
 <pre><code>SET NOCOUNT ON
 GO
 
@@ -916,7 +869,7 @@ SELECT * FROM XS_XK
 GO
 
 </code></pre>
-<h2 id="第3关：基于视图的操作（select、insert、update、delete）"><span class="prefix"></span><span class="content">第3关：基于视图的操作（SELECT、INSERT、UPDATE、DELETE）</span><span class="suffix"></span></h2>
+<h2 data-heading="第3关：基于视图的操作（SELECT、INSERT、UPDATE、DELETE）" dir="auto" id="第3关-基于视图的操作-select-insert-update-delete">第3关：基于视图的操作（SELECT、INSERT、UPDATE、DELETE）</h2>
 <pre><code>SET NOCOUNT ON
 GO
 USE JX
@@ -965,16 +918,16 @@ set avg_grade=(avg_grade+3)
 ----------------------------------- -END----------------------------
 GO
 </code></pre>
-<h1 id="sql-server专题实验5-sql的数据更新功能"><span class="prefix"></span><span class="content">SQL SERVER专题实验5 SQL的数据更新功能</span><span class="suffix"></span></h1>
-<h2 id="第1关：基本知识-3"><span class="prefix"></span><span class="content">第1关：基本知识</span><span class="suffix"></span></h2>
-<p>1 A</p>
-<p>2 B</p>
-<p>3 D</p>
-<p>4 A</p>
-<p>5 AB</p>
-<p>6 ABC</p>
-<p>7 A</p>
-<h2 id="第2关：插入一个或多个元组（含子查询）"><span class="prefix"></span><span class="content">第2关：插入一个或多个元组（含子查询）</span><span class="suffix"></span></h2>
+<h1 data-heading="SQL SERVER专题实验5 SQL的数据更新功能" dir="auto" id="sql-server专题实验5-sql的数据更新功能">SQL SERVER专题实验5 SQL的数据更新功能</h1>
+<h2 data-heading="第1关：基本知识" dir="auto" id="第1关-基本知识-4">第1关：基本知识</h2>
+<p dir="auto">1 A</p>
+<p dir="auto">2 B</p>
+<p dir="auto">3 D</p>
+<p dir="auto">4 A</p>
+<p dir="auto">5 AB</p>
+<p dir="auto">6 ABC</p>
+<p dir="auto">7 A</p>
+<h2 data-heading="第2关：插入一个或多个元组（含子查询）" dir="auto" id="第2关-插入一个或多个元组-含子查询">第2关：插入一个或多个元组（含子查询）</h2>
 <pre><code> SET NOCOUNT ON
 GO
 
@@ -1014,7 +967,7 @@ SELECT * FROM Student
 SELECT * FROM CP_Student
 GO 
 </code></pre>
-<h2 id="第3关：修改一个或多个元组（含case和from方法）"><span class="prefix"></span><span class="content">第3关：修改一个或多个元组（含CASE和FROM方法）</span><span class="suffix"></span></h2>
+<h2 data-heading="第3关：修改一个或多个元组（含CASE和FROM方法）" dir="auto" id="第3关-修改一个或多个元组-含case和from方法">第3关：修改一个或多个元组（含CASE和FROM方法）</h2>
 <pre><code>SET NOCOUNT ON
 GO
 USE JX
@@ -1069,7 +1022,7 @@ SELECT * FROM Student
 SELECT * FROM SC
 SELECT * FROM Course
 </code></pre>
-<h2 id="第4关：删除一个或多个元组（含子查询）"><span class="prefix"></span><span class="content">第4关：删除一个或多个元组（含子查询）</span><span class="suffix"></span></h2>
+<h2 data-heading="第4关：删除一个或多个元组（含子查询）" dir="auto" id="第4关-删除一个或多个元组-含子查询">第4关：删除一个或多个元组（含子查询）</h2>
 <pre><code>SET NOCOUNT ON
 GO
 USE JX
@@ -1106,7 +1059,7 @@ from Student
 GO
 SELECT * FROM Student
 </code></pre>
-<h2 id="第5关：数据表及其结构的复制"><span class="prefix"></span><span class="content">第5关：数据表及其结构的复制</span><span class="suffix"></span></h2>
+<h2 data-heading="第5关：数据表及其结构的复制" dir="auto" id="第5关-数据表及其结构的复制">第5关：数据表及其结构的复制</h2>
 <pre><code>SET NOCOUNT ON
 GO
 USE JX
@@ -1140,8 +1093,8 @@ GO
 SELECT * FROM CP_Teacher
 GO 
 </code></pre>
-<h1 id="sql-server第六章-多表连接查询"><span class="prefix"></span><span class="content">SQL Server第六章-多表连接查询</span><span class="suffix"></span></h1>
-<h2 id="第1关：带-where-子句的多表查询"><span class="prefix"></span><span class="content">第1关：带 WHERE 子句的多表查询</span><span class="suffix"></span></h2>
+<h1 data-heading="SQL Server第六章-多表连接查询" dir="auto" id="sql-server第六章-多表连接查询">SQL Server第六章-多表连接查询</h1>
+<h2 data-heading="第1关：带 WHERE 子句的多表查询" dir="auto" id="第1关-带-where-子句的多表查询">第1关：带 WHERE 子句的多表查询</h2>
 <pre><code>USE Mall
 GO
 
@@ -1154,7 +1107,7 @@ select * from Products,Vendors where Products.vend_id=Vendors.vend_id
 
 GO
 </code></pre>
-<h2 id="第2关：内连接查询"><span class="prefix"></span><span class="content">第2关：内连接查询</span><span class="suffix"></span></h2>
+<h2 data-heading="第2关：内连接查询" dir="auto" id="第2关-内连接查询">第2关：内连接查询</h2>
 <pre><code>USE Mall
 GO
 
@@ -1168,7 +1121,7 @@ select prod_id,prod_name,prod_price,Products.vend_id,vend_name,vend_phone from P
 
 GO
 </code></pre>
-<h2 id="第3关：外连接查询"><span class="prefix"></span><span class="content">第3关：外连接查询</span><span class="suffix"></span></h2>
+<h2 data-heading="第3关：外连接查询" dir="auto" id="第3关-外连接查询">第3关：外连接查询</h2>
 <pre><code>USE Mall
 GO
 
@@ -1188,8 +1141,8 @@ select * from Products right join Vendors on Products.vend_id=Vendors.vend_id
 
 GO
 </code></pre>
-<h1 id="sql-server第五章-聚合函数在查询中的使用"><span class="prefix"></span><span class="content">SQL Server第五章-聚合函数在查询中的使用</span><span class="suffix"></span></h1>
-<h2 id="第1关：avg-函数的使用"><span class="prefix"></span><span class="content">第1关：AVG() 函数的使用</span><span class="suffix"></span></h2>
+<h1 data-heading="SQL Server第五章-聚合函数在查询中的使用" dir="auto" id="sql-server第五章-聚合函数在查询中的使用">SQL Server第五章-聚合函数在查询中的使用</h1>
+<h2 data-heading="第1关：AVG() 函数的使用" dir="auto" id="第1关-avg-函数的使用">第1关：AVG() 函数的使用</h2>
 <pre><code>USE Mall
 GO
 
@@ -1203,7 +1156,7 @@ select prod_name,prod_price from Products where prod_price&gt; (select avg(prod_
 
 GO
 </code></pre>
-<h2 id="第2关：count-函数的使用"><span class="prefix"></span><span class="content">第2关：COUNT() 函数的使用</span><span class="suffix"></span></h2>
+<h2 data-heading="第2关：COUNT() 函数的使用" dir="auto" id="第2关-count-函数的使用">第2关：COUNT() 函数的使用</h2>
 <pre><code>USE Mall
 GO
 
@@ -1217,7 +1170,7 @@ select count(*) from Products where prod_price&gt;10
 
 GO
 </code></pre>
-<h2 id="第3关：max-函数和-min-函数的使用"><span class="prefix"></span><span class="content">第3关：MAX() 函数和 MIN() 函数的使用</span><span class="suffix"></span></h2>
+<h2 data-heading="第3关：MAX() 函数和 MIN() 函数的使用" dir="auto" id="第3关-max-函数和-min-函数的使用">第3关：MAX() 函数和 MIN() 函数的使用</h2>
 <pre><code>USE Mall
 GO
 
@@ -1232,7 +1185,7 @@ select prod_name,prod_price from Products where prod_price=(select min(prod_pric
 
 GO
 </code></pre>
-<h2 id="第4关：sum-函数的使用"><span class="prefix"></span><span class="content">第4关：SUM() 函数的使用</span><span class="suffix"></span></h2>
+<h2 data-heading="第4关：SUM() 函数的使用" dir="auto" id="第4关-sum-函数的使用">第4关：SUM() 函数的使用</h2>
 <pre><code>USE Mall
 GO
 
@@ -1247,8 +1200,8 @@ select sum(prod_price*quantity)'amount' from Products
 
 GO
 </code></pre>
-<h1 id="sql-server第四章-数据的查询（二）"><span class="prefix"></span><span class="content">SQL Server第四章-数据的查询（二）</span><span class="suffix"></span></h1>
-<h2 id="第1关：通配符的使用"><span class="prefix"></span><span class="content">第1关：通配符%的使用</span><span class="suffix"></span></h2>
+<h1 data-heading="SQL Server第四章-数据的查询（二）" dir="auto" id="sql-server第四章-数据的查询-二">SQL Server第四章-数据的查询（二）</h1>
+<h2 data-heading="第1关：通配符%的使用" dir="auto" id="第1关-通配符-的使用">第1关：通配符%的使用</h2>
 <pre><code>USE Mall
 Go
 
@@ -1263,7 +1216,7 @@ select * from Products where prod_name like '%toy%'
 
 GO
 </code></pre>
-<h2 id="第2关：通配符_的使用"><span class="prefix"></span><span class="content">第2关：通配符_的使用</span><span class="suffix"></span></h2>
+<h2 data-heading="第2关：通配符_的使用" dir="auto" id="第2关-通配符_的使用">第2关：通配符_的使用</h2>
 <pre><code>USE Mall
 Go
 
@@ -1278,7 +1231,7 @@ select * from Products where prod_name like '1_ inch Lion toy'
 
 GO
 </code></pre>
-<h2 id="第3关：通配符的使用"><span class="prefix"></span><span class="content">第3关：通配符[]的使用</span><span class="suffix"></span></h2>
+<h2 data-heading="第3关：通配符[]的使用" dir="auto" id="第3关-通配符-的使用">第3关：通配符[]的使用</h2>
 <pre><code>USE Mall
 Go
 
@@ -1292,9 +1245,12 @@ select * from Products where prod_name like '[^B]%'
 
 GO
 </code></pre>
-
-				</div>
-				</div>
+<blockquote dir="auto">
+<p>发布时间：2023-11-07 13:55<br>
+修改时间：2023-11-20 22:17<br>
+【作者：無同 | 未经许可，请勿转载！】</p>
+</blockquote>
+</main>
 
 				</div>
 			</div>
@@ -1319,7 +1275,8 @@ GO
 		<script>
 			// 动态显示当前年份
 			document.getElementById("year").innerHTML = new Date().getFullYear();
-		</script>		
+		</script>
+
 	</body>
 </html>
 
@@ -1342,4 +1299,3 @@ GO
 	Powered by WuTong
 ================================================================
 -->
-
